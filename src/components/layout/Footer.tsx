@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useConsent } from "@/components/consent/ConsentProvider";
 import { navItems } from "@/components/layout/nav";
 import { Container } from "@/components/ui/Container";
 import { HashLink } from "@/components/ui/HashLink";
@@ -9,6 +10,7 @@ import { useLanguage } from "@/i18n/LanguageProvider";
 export function Footer() {
   const year = new Date().getFullYear();
   const { messages } = useLanguage();
+  const { openSettings } = useConsent();
 
   return (
     <footer className="border-t border-background/12 bg-charcoal text-background">
@@ -42,6 +44,13 @@ export function Footer() {
             © {year} {messages.brand.name}
           </p>
           <p className="t-small mt-1 text-background/55">{messages.footer.rights}</p>
+          <button
+            type="button"
+            onClick={openSettings}
+            className="t-small mt-2 text-background/55 transition-colors hover:text-background focus-visible:text-background"
+          >
+            {messages.cookieConsent.settings}
+          </button>
         </div>
       </Container>
     </footer>

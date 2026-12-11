@@ -205,4 +205,16 @@ export const en: Messages = {
   footer: {
     rights: "All rights reserved.",
   },
+  cookieConsent: {
+    title: "Cookie preferences",
+    body: "We use cookies to measure experience and improve advertising performance. You can manage analytics (Google Analytics) and marketing (Meta Pixel) separately. Related scripts will not load without your consent.",
+    analyticsLabel: "Analytics",
+    analyticsDescription: "Measures site usage with Google Analytics 4.",
+    marketingLabel: "Marketing",
+    marketingDescription: "Enables Meta Pixel for ads measurement and conversions.",
+    accept: "Accept all",
+    reject: "Reject all",
+    save: "Save preferences",
+    settings: "Cookie settings",
+  },
 };

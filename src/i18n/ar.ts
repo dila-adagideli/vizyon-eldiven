@@ -205,4 +205,16 @@ export const ar: Messages = {
   footer: {
     rights: "جميع الحقوق محفوظة.",
   },
+  cookieConsent: {
+    title: "تفضيلات ملفات تعريف الارتباط",
+    body: "نستخدم ملفات تعريف الارتباط لقياس التجربة وتحسين الإعلانات. يمكنك إدارة التحليلات (Google Analytics) والتسويق (Meta Pixel) بشكل منفصل. لن تُحمَّل البرامج النصية ذات الصلة دون موافقتك.",
+    analyticsLabel: "التحليلات",
+    analyticsDescription: "يقيس استخدام الموقع عبر Google Analytics 4.",
+    marketingLabel: "التسويق",
+    marketingDescription: "يفعّل Meta Pixel لقياس الإعلانات والتحويلات.",
+    accept: "قبول الكل",
+    reject: "رفض الكل",
+    save: "حفظ التفضيلات",
+    settings: "إعدادات ملفات تعريف الارتباط",
+  },
 };

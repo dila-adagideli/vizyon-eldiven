@@ -205,4 +205,16 @@ export const ru: Messages = {
   footer: {
     rights: "Все права защищены.",
   },
+  cookieConsent: {
+    title: "Настройки cookie",
+    body: "Мы используем cookie для измерения опыта и улучшения рекламы. Вы можете отдельно управлять аналитикой (Google Analytics) и маркетингом (Meta Pixel). Без согласия соответствующие скрипты не загружаются.",
+    analyticsLabel: "Аналитика",
+    analyticsDescription: "Измеряет использование сайта с помощью Google Analytics 4.",
+    marketingLabel: "Маркетинг",
+    marketingDescription: "Включает Meta Pixel для измерения рекламы и конверсий.",
+    accept: "Принять все",
+    reject: "Отклонить все",
+    save: "Сохранить настройки",
+    settings: "Настройки cookie",
+  },
 };

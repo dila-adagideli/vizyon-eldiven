@@ -205,4 +205,16 @@ export const tr: Messages = {
   footer: {
     rights: "Tüm hakları saklıdır.",
   },
+  cookieConsent: {
+    title: "Çerez tercihleri",
+    body: "Deneyimi ölçmek ve reklam performansını iyileştirmek için çerez kullanıyoruz. Analitik (Google Analytics) ve pazarlama (Meta Pixel) tercihlerini ayrı ayrı yönetebilirsiniz. Onayınız olmadan ilgili scriptler yüklenmez.",
+    analyticsLabel: "Analitik",
+    analyticsDescription: "Google Analytics 4 ile site kullanımını ölçer.",
+    marketingLabel: "Pazarlama",
+    marketingDescription: "Meta Pixel ile reklam ölçümü ve dönüşüm takibi yapar.",
+    accept: "Tümünü kabul et",
+    reject: "Tümünü reddet",
+    save: "Tercihleri kaydet",
+    settings: "Çerez ayarları",
+  },
 };

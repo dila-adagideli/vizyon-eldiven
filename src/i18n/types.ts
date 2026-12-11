@@ -133,4 +133,16 @@ export type Messages = {
   footer: {
     rights: string;
   };
+  cookieConsent: {
+    title: string;
+    body: string;
+    analyticsLabel: string;
+    analyticsDescription: string;
+    marketingLabel: string;
+    marketingDescription: string;
+    accept: string;
+    reject: string;
+    save: string;
+    settings: string;
+  };
 };

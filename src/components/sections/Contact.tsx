@@ -1,9 +1,10 @@
 "use client";
 
-import { sendGAEvent } from "@next/third-parties/google";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { trackGAEvent } from "@/lib/analytics";
+import { trackMetaEvent } from "@/lib/meta-pixel";
 import {
   contactConfig,
   getMailtoHref,
@@ -72,10 +73,14 @@ export function Contact() {
                   className="editorial-link mt-3 inline-block font-display text-[1.35rem] tracking-[-0.02em] text-background sm:text-[1.5rem]"
                   aria-label="WhatsApp üzerinden iletişime geç"
                   onClick={() => {
-                    sendGAEvent("event", "whatsapp_click", {
+                    trackGAEvent("whatsapp_click", {
                       link_type: "whatsapp",
                       link_location: "contact",
                       link_url: phoneHref,
+                    });
+                    trackMetaEvent("WhatsAppClick", {
+                      link_type: "whatsapp",
+                      link_location: "contact",
                     });
                   }}
                 >
@@ -97,10 +102,14 @@ export function Contact() {
                     contactConfig.email,
                   )}
                   onClick={() => {
-                    sendGAEvent("event", "email_click", {
+                    trackGAEvent("email_click", {
                       link_type: "email",
                       link_location: "contact",
                       link_url: emailHref,
+                    });
+                    trackMetaEvent("EmailClick", {
+                      link_type: "email",
+                      link_location: "contact",
                     });
                   }}
                 >
@@ -121,7 +130,7 @@ export function Contact() {
                   className="editorial-link mt-3 inline-block font-display text-[1.35rem] tracking-[-0.02em] text-background sm:text-[1.5rem]"
                   aria-label={messages.a11y.openInstagram}
                   onClick={() => {
-                    sendGAEvent("event", "instagram_click", {
+                    trackGAEvent("instagram_click", {
                       link_type: "instagram",
                       link_location: "contact",
                       link_url: instagramHref,
@@ -145,7 +154,7 @@ export function Contact() {
                   className="editorial-link mt-3 inline-block font-display text-[1.35rem] tracking-[-0.02em] text-background sm:text-[1.5rem]"
                   aria-label={messages.a11y.openFacebook}
                   onClick={() => {
-                    sendGAEvent("event", "facebook_click", {
+                    trackGAEvent("facebook_click", {
                       link_type: "facebook",
                       link_location: "contact",
                       link_url: facebookHref,
