@@ -140,9 +140,13 @@ export type Messages = {
     analyticsDescription: string;
     marketingLabel: string;
     marketingDescription: string;
+    analyticsService: string;
+    marketingService: string;
+    servicesHeading: string;
     accept: string;
     reject: string;
     save: string;
     settings: string;
+    back: string;
   };
 };
